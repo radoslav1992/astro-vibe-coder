@@ -42,6 +42,7 @@ generateRoute.post("/", async (c) => {
     try {
       for await (const chunk of generateSite({
         apiKey: c.env.GEMINI_API_KEY,
+        model: c.env.GEMINI_MODEL,
         prompt: body.prompt,
         history: body.history,
         currentFiles: body.currentFiles,

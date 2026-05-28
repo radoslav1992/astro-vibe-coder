@@ -15,6 +15,9 @@ export interface Env {
   CF_PAGES_PROJECT: string;
   ALLOWED_ORIGINS: string;
 
+  /** Optional Gemini model id override (defaults to gemini-3.5-flash). */
+  GEMINI_MODEL?: string;
+
   /* --- secrets (wrangler secret put ...) --- */
   /** Google Gemini API key. */
   GEMINI_API_KEY: string;

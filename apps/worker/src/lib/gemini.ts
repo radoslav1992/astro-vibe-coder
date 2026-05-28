@@ -16,10 +16,10 @@ import type {
 } from "@avc/shared-types";
 
 /**
- * The PRD specifies "Gemini 3.1 Pro". That maps to the API model id below.
+ * Gemini model id. Set to "gemini-3.5-flash".
  * Override with the `GEMINI_MODEL` env var if the deployed alias differs.
  */
-const DEFAULT_MODEL = "gemini-3.1-pro";
+const DEFAULT_MODEL = "gemini-3.5-flash";
 const API_BASE = "https://generativelanguage.googleapis.com/v1beta/models";
 
 /**

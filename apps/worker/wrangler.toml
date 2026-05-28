@@ -16,6 +16,7 @@ migrations_dir = "../../packages/database/drizzle"
 # are set with `wrangler secret put <NAME>` and must NOT live in this file.
 [vars]
 ENVIRONMENT = "development"
+GEMINI_MODEL = "gemini-3.5-flash"
 GITHUB_ORG = "astro-vibe-sites"
 CF_PAGES_PROJECT = "avc-sites"
 # Comma-separated allow-list for CORS. The local Astro dev server runs on 4321.
