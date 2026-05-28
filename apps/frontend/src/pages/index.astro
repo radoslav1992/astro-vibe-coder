@@ -1,0 +1,83 @@
+---
+import Base from "../layouts/Base.astro";
+
+const features = [
+  { icon: "💬", title: "Just describe it", body: "Tell the AI what you want in plain English. No code, no templates, no drag-and-drop.", bg: "bg-sky" },
+  { icon: "⚡", title: "Live preview", body: "A real Astro dev server runs in your browser. Watch your site build as you type.", bg: "bg-mint" },
+  { icon: "🚀", title: "One-click deploy", body: "Publish straight to a fresh GitHub repo and Cloudflare Pages — live in seconds.", bg: "bg-blush" },
+];
+
+const steps = [
+  { n: "1", t: "Prompt", d: "“Build a landing page for a real estate tracker.”" },
+  { n: "2", t: "Preview", d: "Optimised Astro + Tailwind renders instantly in the canvas." },
+  { n: "3", t: "Publish", d: "Your *.pages.dev site goes live on the edge." },
+];
+---
+
+<Base title="Astro Vibe Coder · AI website builder">
+  <!-- Nav -->
+  <nav class="brutal-border sticky top-0 z-10 flex items-center justify-between border-b-2 bg-butter px-6 py-3">
+    <span class="text-lg font-black tracking-tight">⚡ astro vibe coder</span>
+    <a href="/builder" class="brutal-btn bg-white text-sm">Open builder →</a>
+  </nav>
+
+  <!-- Hero -->
+  <header class="mx-auto max-w-5xl px-6 py-20 text-center">
+    <span class="brutal-border inline-block bg-lilac px-3 py-1 text-xs font-black uppercase tracking-widest">
+      Conversational website builder
+    </span>
+    <h1 class="mt-6 text-5xl font-black leading-[1.05] tracking-tight sm:text-7xl">
+      Describe a website.<br />
+      <span class="bg-mint px-2">Ship it in minutes.</span>
+    </h1>
+    <p class="mx-auto mt-6 max-w-2xl text-lg font-medium text-ink/70">
+      An AI builder that writes clean, high-performance Astro + Tailwind code,
+      previews it live in your browser, and deploys it to Cloudflare Pages — no
+      developer required.
+    </p>
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-4">
+      <a href="/builder" class="brutal-btn bg-butter text-lg shadow-brutal-lg">Start building — it's free</a>
+      <a href="#how" class="brutal-btn bg-white text-lg">See how it works</a>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section class="mx-auto grid max-w-5xl gap-6 px-6 pb-16 md:grid-cols-3">
+    {features.map((f) => (
+      <div class={`brutal-card p-6 ${f.bg}`}>
+        <div class="text-4xl">{f.icon}</div>
+        <h3 class="mt-3 text-xl font-black">{f.title}</h3>
+        <p class="mt-2 text-sm font-medium text-ink/80">{f.body}</p>
+      </div>
+    ))}
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="brutal-border border-y-2 bg-paper px-6 py-16">
+    <div class="mx-auto max-w-5xl">
+      <h2 class="text-center text-3xl font-black">How it works</h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        {steps.map((s) => (
+          <div class="brutal-card bg-white p-6">
+            <span class="brutal-border grid h-10 w-10 place-items-center bg-butter text-lg font-black">{s.n}</span>
+            <h3 class="mt-4 text-lg font-black">{s.t}</h3>
+            <p class="mt-1 text-sm font-medium text-ink/70">{s.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="mx-auto max-w-3xl px-6 py-20 text-center">
+    <div class="brutal-card bg-lilac p-10 shadow-brutal-lg">
+      <h2 class="text-3xl font-black">Your next site is one prompt away.</h2>
+      <p class="mt-3 font-medium text-ink/70">Open the builder and watch an Astro site assemble itself, live.</p>
+      <a href="/builder" class="brutal-btn mt-6 bg-white text-lg">Open the builder →</a>
+    </div>
+  </section>
+
+  <footer class="brutal-border border-t-2 bg-ink px-6 py-6 text-center text-sm font-semibold text-white">
+    Built with Astro · Hono · Cloudflare Workers · WebContainers
+  </footer>
+</Base>

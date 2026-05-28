@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-paper text-ink antialiased;
+  }
+}
+
+@layer components {
+  /* Reusable Neubrutalist primitives shared by .astro pages and React islands. */
+  .brutal-border {
+    @apply border-2 border-ink;
+  }
+  .brutal-card {
+    @apply border-2 border-ink bg-white shadow-brutal;
+  }
+  .brutal-btn {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-ink bg-white px-4 py-2 font-bold shadow-brutal transition-transform;
+    @apply hover:-translate-x-[1px] hover:-translate-y-[1px] hover:shadow-brutal-lg;
+    @apply active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+  }
+  .brutal-input {
+    @apply w-full border-2 border-ink bg-white px-3 py-2 shadow-brutal-sm outline-none;
+    @apply focus:shadow-brutal;
+  }
+}

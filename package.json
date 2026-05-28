@@ -1,0 +1,24 @@
+{
+  "name": "astro-vibe-coder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered Astro website builder — a conversational micro-SaaS that generates, previews, and deploys Astro + Tailwind marketing sites.",
+  "type": "module",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "dev:frontend": "pnpm --filter @avc/frontend dev",
+    "dev:worker": "pnpm --filter @avc/worker dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "db:generate": "pnpm --filter @avc/database generate"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  },
+  "packageManager": "pnpm@10.33.0"
+}

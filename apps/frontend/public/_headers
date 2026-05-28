@@ -1,0 +1,6 @@
+# Cloudflare Pages headers.
+# WebContainers require cross-origin isolation (SharedArrayBuffer), so the
+# builder route must be served with COOP + COEP.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp

@@ -1,0 +1,9 @@
+---
+import Base from "../layouts/Base.astro";
+import { Builder } from "../components/Builder";
+---
+
+<Base title="Builder · Astro Vibe Coder">
+  <!-- client:only — the Builder owns the WebContainer, which is browser-only. -->
+  <Builder client:only="react" />
+</Base>
